@@ -1,0 +1,71 @@
+image_id,lesion_type,age,sex
+img_000,Melanocytic Nevus,44,male
+img_001,Melanocytic Nevus,47,male
+img_002,Melanocytic Nevus,58,male
+img_003,Melanocytic Nevus,30,female
+img_004,Melanocytic Nevus,46,male
+img_005,Melanocytic Nevus,59,male
+img_006,Melanocytic Nevus,74,female
+img_007,Melanocytic Nevus,65,male
+img_008,Melanocytic Nevus,49,male
+img_009,Melanocytic Nevus,52,male
+img_010,Melanoma,46,female
+img_011,Melanoma,36,female
+img_012,Melanoma,40,female
+img_013,Melanoma,78,female
+img_014,Melanoma,39,male
+img_015,Melanoma,42,male
+img_016,Melanoma,70,male
+img_017,Melanoma,61,female
+img_018,Melanoma,49,female
+img_019,Melanoma,29,female
+img_020,Basal Cell Carcinoma,61,male
+img_021,Basal Cell Carcinoma,56,male
+img_022,Basal Cell Carcinoma,76,female
+img_023,Basal Cell Carcinoma,73,female
+img_024,Basal Cell Carcinoma,72,male
+img_025,Basal Cell Carcinoma,74,male
+img_026,Basal Cell Carcinoma,73,female
+img_027,Basal Cell Carcinoma,23,male
+img_028,Basal Cell Carcinoma,22,male
+img_029,Basal Cell Carcinoma,69,female
+img_030,Benign Keratosis,22,male
+img_031,Benign Keratosis,65,male
+img_032,Benign Keratosis,36,female
+img_033,Benign Keratosis,44,female
+img_034,Benign Keratosis,63,male
+img_035,Benign Keratosis,78,male
+img_036,Benign Keratosis,79,male
+img_037,Benign Keratosis,27,female
+img_038,Benign Keratosis,50,male
+img_039,Benign Keratosis,39,male
+img_040,Actinic Keratosis,61,male
+img_041,Actinic Keratosis,58,female
+img_042,Actinic Keratosis,36,female
+img_043,Actinic Keratosis,22,male
+img_044,Actinic Keratosis,71,female
+img_045,Actinic Keratosis,55,female
+img_046,Actinic Keratosis,57,female
+img_047,Actinic Keratosis,58,female
+img_048,Actinic Keratosis,68,female
+img_049,Actinic Keratosis,46,male
+img_050,Dermatofibroma,64,female
+img_051,Dermatofibroma,46,male
+img_052,Dermatofibroma,76,male
+img_053,Dermatofibroma,74,male
+img_054,Dermatofibroma,68,female
+img_055,Dermatofibroma,74,male
+img_056,Dermatofibroma,48,female
+img_057,Dermatofibroma,43,female
+img_058,Dermatofibroma,68,female
+img_059,Dermatofibroma,47,female
+img_060,Vascular Lesion,38,female
+img_061,Vascular Lesion,33,male
+img_062,Vascular Lesion,36,male
+img_063,Vascular Lesion,71,female
+img_064,Vascular Lesion,31,male
+img_065,Vascular Lesion,38,male
+img_066,Vascular Lesion,42,male
+img_067,Vascular Lesion,79,male
+img_068,Vascular Lesion,46,male
+img_069,Vascular Lesion,66,male
